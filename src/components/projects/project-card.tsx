@@ -48,7 +48,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
             </a>
           )}
         </motion.div>
-        <span className="project-number">0{index + 1}</span>
+        <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
       </div>
       <div className="project-info">
         <div><p>{project.category} · {project.year}</p><h3>{project.name}</h3></div>

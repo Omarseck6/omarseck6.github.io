@@ -36,7 +36,22 @@ export type Project = {
   liveUrl?: string;
   /** Label of the live link, e.g. for an app store page instead of a website. */
   liveLabel?: string;
+  /** Additional public links shown on the case-study page (e.g. a second app store listing). */
+  extraLinks?: ProjectLink[];
+  /** Extra screenshots shown on the case-study page. `mobile` renders as a row of phone screens. */
+  gallery?: ProjectShot[];
   githubUrl?: string;
+};
+
+export type ProjectLink = {
+  label: string;
+  href: string;
+};
+
+export type ProjectShot = {
+  src: string;
+  alt: string;
+  kind: "desktop" | "mobile";
 };
 
 export type CvVersion = {

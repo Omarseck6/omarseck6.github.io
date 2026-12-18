@@ -23,7 +23,6 @@ export const portfolio = {
     { code: "EN", label: "English", language: "en", href: "/cv/omar-seck-cv-en.pdf" },
   ] satisfies CvVersion[],
   yearsExperience: 4,
-  projectsCompleted: 4,
   education: {
     degree: "professional Bachelor's degree in Software Engineering",
     school: "Institut Supérieur d'Informatique (ISI), Dakar",
@@ -158,14 +157,28 @@ export const projects: Project[] = [
     name: "Bokk Dem",
     category: "Mobility & Delivery Platform",
     description:
-      "MVP bringing together a Customer app, a Driver app and a backend API for urban mobility and deliveries.",
+      "Moto-taxi and parcel-delivery platform for Dakar: a Customer app, a Driver app and a backend API, both apps live on Google Play.",
     longDescription:
-      "Bokk Dem is a mobility and delivery platform built as an MVP with three products: a Customer app, a Driver app and a backend API. It covers mapping and real-time geolocation with Google Maps, push notifications with Firebase Cloud Messaging, SMS OTP verification and a payment journey. The apps are built with React Native / Expo, the API with NestJS on PostgreSQL / Supabase, deployed on a Linux VPS behind Nginx and PM2, with mobile releases automated through GitHub Actions and EAS. The Driver app is live on Google Play.",
+      "Bokk Dem is a mobility and delivery platform built as an MVP with three products: a Customer app (book a moto-taxi or an express delivery, see the fare before leaving, follow the driver live, pay cash or with Wave), a Driver app (accept rides with a swipe, turn-by-turn navigation, net earnings and ride history) and a backend API. It covers mapping and real-time geolocation with Google Maps, push notifications with Firebase Cloud Messaging, SMS OTP verification and a payment journey. The apps are built with React Native / Expo, the API with NestJS on PostgreSQL / Supabase, deployed on a Linux VPS behind Nginx and PM2, with mobile releases automated through GitHub Actions and EAS. Both apps are live on Google Play.",
     technologies: ["React Native", "Expo", "NestJS", "PostgreSQL", "Supabase", "Firebase / FCM", "Google Maps", "GitHub Actions", "EAS"],
     accent: "#1F8A5B",
     year: "2026",
-    liveUrl: "https://play.google.com/store/apps/details?id=com.bokkdem.driver",
-    liveLabel: "View on Google Play",
+    image: "/images/bokk-dem.webp",
+    liveUrl: "https://play.google.com/store/apps/details?id=com.bokkdem.customer",
+    liveLabel: "Customer app on Google Play",
+    extraLinks: [
+      { label: "Driver app on Google Play", href: "https://play.google.com/store/apps/details?id=com.bokkdem.driver" },
+    ],
+    gallery: [
+      { src: "/images/bokk-dem-screen-1.webp", alt: "Customer app – booking a nearby moto-taxi", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-2.webp", alt: "Customer app – fare estimate before the ride", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-3.webp", alt: "Customer app – live ride tracking", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-4.webp", alt: "Customer app – cash or Wave payment", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-5.webp", alt: "Customer app – express parcel delivery", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-6.webp", alt: "Driver app – accepting a new ride", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-7.webp", alt: "Driver app – pickup and start of the ride", kind: "mobile" },
+      { src: "/images/bokk-dem-screen-8.webp", alt: "Driver app – earnings and ride history", kind: "mobile" },
+    ],
   },
   {
     slug: "exijob",
@@ -180,6 +193,65 @@ export const projects: Project[] = [
     year: "2026",
     image: "/images/exijob.webp",
     liveUrl: "https://exijob.com",
+  },
+  {
+    slug: "exigences-groupe",
+    name: "Exigences Groupe",
+    category: "Corporate Website & Careers",
+    description:
+      "Corporate platform of a Dakar · Paris consulting group presenting its four divisions — IT, recruitment, production and training — with a careers space.",
+    longDescription:
+      "Exigences Groupe is a French multi-service firm established in Senegal that supports companies and institutions with digital transformation, recruitment, communication and training. I built its corporate platform on a custom WordPress theme: a single entry point for the four divisions (ExiTech, ExiJob, ExiProd, ExiSchool), case studies, the team, news, and a careers space powered by WP Job Manager with job listings, online applications, résumés and job alerts. The site is tuned for SEO, fast loading and lead generation through contact forms and project calls-to-action.",
+    technologies: ["WordPress", "PHP", "Custom theme", "Elementor", "WP Job Manager", "JavaScript", "AIOSEO"],
+    accent: "#D4A72C",
+    year: "2026",
+    image: "/images/exigences-groupe.webp",
+    liveUrl: "https://exigencesgroupe.com/",
+  },
+  {
+    slug: "magic-land",
+    name: "Magic Land",
+    category: "Leisure & Hospitality Website",
+    description:
+      "Website for Dakar's amusement park on the Corniche: attractions, events, hotel and restaurant, pricing and visit planning.",
+    longDescription:
+      "Magic Land has welcomed families on Dakar's Corniche Ouest since 2004 — amusement park, pool, hotel, cinema and event venues in one place. I designed and developed its website on a custom WordPress theme with a bold, playful identity: a “Je viens pour…” visit planner that adapts the content to the visitor's intent (a day at the park, an event, a stay or a meal), the four universes of the complex, attractions, events and reception rooms, hotel & restaurant, pricing, a video tour and practical information, with click-to-call and directions built in.",
+    technologies: ["WordPress", "PHP", "Custom theme", "JavaScript", "CSS", "Responsive UI"],
+    accent: "#F2B01E",
+    year: "2026",
+    image: "/images/magic-land.webp",
+    liveUrl: "https://magiclandsen.com/",
+    gallery: [{ src: "/images/magic-land-2.webp", alt: "Magic Land – video tour and programme", kind: "desktop" }],
+  },
+  {
+    slug: "cheikh-baye-hady-niass",
+    name: "Cheikh Baye Hady Niass",
+    category: "Official Platform",
+    description:
+      "Official platform of a Senegalese religious leader: biography, actions, agenda, media library, Dahira membership and donations.",
+    longDescription:
+      "The official digital platform of Cheikh Baye Hady Niass, grandson of Baye Niass, serving the Fayda Tidiane community in Senegal and abroad. Built on a custom WordPress theme with a distinctive identity inspired by traditional patterns, it brings together his biography, social and educational actions (including the Nujum Al-Huda Islamic complex), an agenda, news and a YouTube-powered media library. It also handles community journeys: a multi-step Dahira membership form, audience requests and donations through Wave and Orange Money, with French and Arabic content.",
+    technologies: ["WordPress", "PHP", "Custom theme", "JavaScript", "YouTube API", "Wave / Orange Money"],
+    accent: "#C0262D",
+    year: "2026",
+    image: "/images/cheikh-baye-hady-niass.webp",
+    liveUrl: "https://cheikhbayehadyniass.com/",
+    gallery: [{ src: "/images/cheikh-baye-hady-niass-2.webp", alt: "Cheikh Baye Hady Niass – welcome and mission sections", kind: "desktop" }],
+  },
+  {
+    slug: "and-defar-nioro",
+    name: "And Defar Nioro",
+    category: "Civic Movement Website",
+    description:
+      "Website for ADN, a citizen movement for the development of the commune of Nioro: vision, priorities, village representatives and participation.",
+    longDescription:
+      "ADN – And Defar Nioro (Alliance for the Development of the Commune of Nioro) is a political and citizen movement bringing together residents, youth, women, economic actors and the diaspora around the development of Nioro and the Niombato. I built its website with WordPress and Elementor on a custom child theme: the movement and its founder, six development priorities (education, jobs, agriculture, health, infrastructure, governance), a representative in every village, video interviews, a gallery and news, plus participation and contribution forms powered by Fluent Forms.",
+    technologies: ["WordPress", "PHP", "Elementor", "Custom child theme", "Fluent Forms", "JavaScript"],
+    accent: "#1E6B3A",
+    year: "2026",
+    image: "/images/andefar-nioro.webp",
+    liveUrl: "https://andefarnioro.org/",
+    gallery: [{ src: "/images/andefar-nioro-2.webp", alt: "And Defar Nioro – call to action and video interview", kind: "desktop" }],
   },
   {
     slug: "yobbal",

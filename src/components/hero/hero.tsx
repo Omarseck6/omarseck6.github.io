@@ -11,7 +11,7 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 import Image from "next/image";
 import { useRef } from "react";
 import { CvButton } from "@/components/cv/cv-button";
-import { portfolio, skillGroups } from "@/data/portfolio";
+import { portfolio, projects, skillGroups } from "@/data/portfolio";
 
 // Rounded down to a multiple of 5 for the "N+" metric.
 const technologyCount = Math.floor(skillGroups.flatMap((group) => group.skills).length / 5) * 5;
@@ -150,7 +150,7 @@ export function Hero() {
           <div className="metric-row">
             <div className="metric-card">
               <strong>
-                {portfolio.projectsCompleted}
+                {projects.length}
                 <sup>+</sup>
               </strong>
               <span>Products shipped</span>

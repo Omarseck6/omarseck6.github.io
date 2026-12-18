@@ -1424,6 +1424,11 @@ a {
   line-height: 0.75;
   letter-spacing: -0.09em;
 }
+.case-heading.is-long h1 {
+  font-size: clamp(56px, 8.5vw, 150px);
+  line-height: 0.86;
+  letter-spacing: -0.07em;
+}
 .case-heading > span {
   display: block;
   max-width: 540px;
@@ -1482,6 +1487,50 @@ a {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 45px;
+}
+
+/* Case-study gallery */
+.case-gallery {
+  padding: 130px 0 145px;
+}
+.case-gallery .eyebrow {
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 48px;
+}
+.case-gallery-grid {
+  display: grid;
+  gap: 28px;
+}
+.case-gallery-grid.is-mobile {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 40px 22px;
+}
+.case-shot {
+  margin: 0;
+}
+.case-shot-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+  background: #100b0c;
+}
+.case-shot-desktop .case-shot-frame {
+  aspect-ratio: 16/10;
+  border-radius: 12px;
+}
+.case-shot-mobile .case-shot-frame {
+  aspect-ratio: 1/2;
+  border-radius: 22px;
+}
+.case-shot-img {
+  object-fit: cover;
+  object-position: center top;
+}
+.case-shot figcaption {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.45);
+  font: 400 12px/1.5 var(--font-inter);
 }
 
 @media (max-width: 1100px) {
@@ -1705,6 +1754,16 @@ a {
   }
   .case-heading h1 {
     font-size: 22vw;
+  }
+  .case-heading.is-long h1 {
+    font-size: 13vw;
+  }
+  .case-gallery {
+    padding: 90px 0 100px;
+  }
+  .case-gallery-grid.is-mobile {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
   }
   .case-heading > span {
     margin-left: 0;

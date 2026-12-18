@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { portfolio } from "@/data/portfolio";
+import { portfolio, projects } from "@/data/portfolio";
 import { Reveal } from "@/components/ui/reveal";
 
 export function About() {
@@ -21,7 +21,7 @@ export function About() {
 
         <div className="about-details">
           <Reveal className="about-stats">
-            <div><strong>{portfolio.projectsCompleted}<sup>+</sup></strong><span>Projects completed</span></div>
+            <div><strong>{projects.length}<sup>+</sup></strong><span>Projects completed</span></div>
             <div><strong>{portfolio.yearsExperience}<sup>+</sup></strong><span>Years of experience</span></div>
           </Reveal>
           <Reveal delay={0.12} className="about-image-wrap">
